@@ -16,7 +16,7 @@ GET {{baseUrl}}/api/v1/products/4
 Accept: application/json
 
 ### PRODUCT Pagination
-GET {{baseUrl}}/api/v1/products?size=2222
+GET {{baseUrl}}/api/v1/products?size=10
 Accept: application/json
 
 ### CREATE PRODUCT
@@ -25,8 +25,8 @@ Content-Type: application/json
 
 {
     "name": "Test",
-    "price": 27500,
-    "stock": 30
+    "price": 1000,
+    "stock": 5
 }
 
 ### UPDATE PRODUCT

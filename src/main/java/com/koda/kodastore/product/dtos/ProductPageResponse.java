@@ -17,3 +17,8 @@ public record ProductPageResponse(
         return new ProductPageResponse(items, page.nextCursor(), page.hasMore());
     }
 }
+
+// @ConfigurationProperties(prefix = "kodastore.product")
+// public record ProductProperties(
+// BigDecimal minPrice, int maxPageSize) {
+// }

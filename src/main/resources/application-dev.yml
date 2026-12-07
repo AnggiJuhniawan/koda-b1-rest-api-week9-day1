@@ -1,0 +1,26 @@
+logging:
+  level:
+    root: info
+    '[com.koda.kodastore]': DEBUG
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,info
+
+kodastore:
+  product:
+    min-price: 1000
+    max-page-size: 100
+
+
+springdoc:
+  api-docs:
+    enabled: true
+
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+    tags-sorter: alpha
+    doc-expansion: none
